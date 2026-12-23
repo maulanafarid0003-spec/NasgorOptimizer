@@ -1,0 +1,19 @@
+clear-items:
+  enabled: true
+  interval-seconds: 300
+  warn-at-seconds: [60, 15, 5]
+  max-age-ticks: 3600
+  protect-named-items: true
+  protected-materials:
+    - NETHERITE_BLOCK
+    - DRAGON_EGG
+    - BEACON
+    - TOTEM_OF_UNDYING
+    - ELYTRA
+    - MACE
+    - SHULKER_BOX
+
+chunk-limits:
+  max-items-per-chunk: 120
+  max-minecarts-per-chunk: 16
+  
