@@ -1,0 +1,14 @@
+name: NasgorOptimizer
+version: 1.0.0
+main: id.nasgor.optimizer.NasgorOptimizerPlugin
+api-version: '1.21'
+folia-supported: false
+commands:
+  nasgoropt:
+    description: Kontrol NasgorOptimizer
+    usage: /<command> <status|clearitems|reload>
+    permission: nasgoropt.admin
+permissions:
+  nasgoropt.admin:
+    default: op
+    
